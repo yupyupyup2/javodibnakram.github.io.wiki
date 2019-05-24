@@ -1,0 +1,2 @@
+Welcome to the javodibnakram.github.io wiki!
+Tengo VIH desde los 15 años tube un hijo a Los 17 y me enamore alos 19 deuna Chavo de 25 anos El solo jugo conmigo ast que yo cumpli 26 anos estanfo con El perdi mi felicidad y deje de ser esa Nina sonriente  y feliz
